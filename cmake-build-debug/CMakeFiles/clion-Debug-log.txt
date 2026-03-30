@@ -1,0 +1,1 @@
+CMakeLists.txt not found in /Users/zinin/Docs/MIPT/2_semester/TP/tp2026_bobzinin Select CMakeLists.txt
